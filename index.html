@@ -3,90 +3,404 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="p:domain_verify" content="944fd16a9d8eff7da2571b5b44ff45e6"/>
 <title>Sawera Abbas | SEO Expert Portfolio</title>
 <meta name="description" content="Professional portfolio of Sawera Abbas, an SEO Expert specializing in On-Page, Off-Page, Technical and Local SEO, social media posting and Canva design.">
+
 <style>
 :root{--bg:#07111f;--card:#0d1b2e;--text:#eef5ff;--muted:#9fb0c7;--accent:#6ee7b7;--accent2:#60a5fa;--line:#1e3550}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,Arial,sans-serif;background:linear-gradient(135deg,#07111f,#0a1627 55%,#07111f);color:var(--text);line-height:1.6}
-a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:linear-gradient(135deg,#07111f,#0a1627 55%,#07111f);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+
 nav{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:22px;font-weight:800}.logo span{color:var(--accent)}
-.links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover{color:var(--accent)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:22px;font-weight:800}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:24px;color:var(--muted);font-size:14px}
+.links a:hover{color:var(--accent)}
+
 .hero{padding:110px 0 90px;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center}
 .badge{display:inline-block;border:1px solid #29506d;color:var(--accent);padding:7px 13px;border-radius:30px;font-size:13px;margin-bottom:20px;background:#0a1b2c}
-h1{font-size:clamp(46px,7vw,78px);line-height:1.02;letter-spacing:-3px;margin-bottom:22px}.hero h1 span{color:var(--accent)}
+h1{font-size:clamp(46px,7vw,78px);line-height:1.02;letter-spacing:-3px;margin-bottom:22px}
+.hero h1 span{color:var(--accent)}
 .hero p{color:var(--muted);font-size:18px;max-width:650px}
-.buttons{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}.btn{padding:13px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line)}.primary{background:var(--accent);color:#062016;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
-.profile-card{background:linear-gradient(145deg,#10243b,#0b1728);border:1px solid var(--line);padding:35px;border-radius:24px;box-shadow:0 20px 60px #0005}.initials{width:115px;height:115px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06111c;font-size:36px;font-weight:900;margin-bottom:24px}.profile-card h3{font-size:25px}.profile-card p{font-size:14px;margin-top:5px}
-section{padding:85px 0}.section-head{margin-bottom:38px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.section-head h2{font-size:40px;line-height:1.1;margin-top:8px}.section-head p{color:var(--muted);max-width:700px;margin-top:12px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about p{color:var(--muted);margin-bottom:14px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.fact{padding:22px;background:var(--card);border:1px solid var(--line);border-radius:15px}.fact strong{display:block;font-size:25px;color:var(--accent)}.fact small{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:26px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:#35617e}.icon{font-size:26px;margin-bottom:14px}.card h3{margin-bottom:8px}.card p{color:var(--muted);font-size:14px}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{border:1px solid var(--line);background:#0b192a;padding:11px 15px;border-radius:10px;color:#cbd8e8}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;justify-content:space-between;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);padding:22px;border-radius:16px}.project h3{font-size:17px}.project p{color:var(--muted);font-size:13px;margin-top:4px}.view{color:var(--accent);font-size:13px;font-weight:800;white-space:nowrap}
-.cta{background:linear-gradient(120deg,#0e2940,#102c36);border:1px solid #26526a;border-radius:24px;padding:55px;text-align:center}.cta h2{font-size:42px}.cta p{color:var(--muted);max-width:650px;margin:12px auto 25px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-box{background:var(--card);border:1px solid var(--line);padding:24px;border-radius:16px}.contact-box span{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}.contact-box a,.contact-box strong{display:block;margin-top:4px}
+
+.buttons{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:13px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line)}
+.primary{background:var(--accent);color:#062016;border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+
+.profile-card{background:linear-gradient(145deg,#10243b,#0b1728);border:1px solid var(--line);padding:35px;border-radius:24px;box-shadow:0 20px 60px #0005}
+.initials{width:115px;height:115px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06111c;font-size:36px;font-weight:900;margin-bottom:24px}
+.profile-card h3{font-size:25px}
+.profile-card p{font-size:14px;margin-top:5px}
+
+section{padding:85px 0}
+.section-head{margin-bottom:38px}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
+.section-head h2{font-size:40px;line-height:1.1;margin-top:8px}
+.section-head p{color:var(--muted);max-width:700px;margin-top:12px}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.about p{color:var(--muted);margin-bottom:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.fact{padding:22px;background:var(--card);border:1px solid var(--line);border-radius:15px}
+.fact strong{display:block;font-size:25px;color:var(--accent)}
+.fact small{color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:26px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#35617e}
+.icon{font-size:26px;margin-bottom:14px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{border:1px solid var(--line);background:#0b192a;padding:11px 15px;border-radius:10px;color:#cbd8e8}
+
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{display:flex;justify-content:space-between;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);padding:22px;border-radius:16px}
+.project h3{font-size:17px}
+.project p{color:var(--muted);font-size:13px;margin-top:4px}
+.view{color:var(--accent);font-size:13px;font-weight:800;white-space:nowrap}
+
+.cta{background:linear-gradient(120deg,#0e2940,#102c36);border:1px solid #26526a;border-radius:24px;padding:55px;text-align:center}
+.cta h2{font-size:42px}
+.cta p{color:var(--muted);max-width:650px;margin:12px auto 25px}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-box{background:var(--card);border:1px solid var(--line);padding:24px;border-radius:16px}
+.contact-box span{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.contact-box a,.contact-box strong{display:block;margin-top:4px}
+
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;text-align:center}
-@media(max-width:800px){.links{display:none}.hero,.about,.contact{grid-template-columns:1fr}.hero{padding-top:75px}.grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.cta{padding:35px 20px}.cta h2{font-size:32px}section{padding:65px 0}}
+
+@media(max-width:800px){
+.links{display:none}
+.hero,.about,.contact{grid-template-columns:1fr}
+.hero{padding-top:75px}
+.grid{grid-template-columns:1fr}
+.projects{grid-template-columns:1fr}
+.cta{padding:35px 20px}
+.cta h2{font-size:32px}
+section{padding:65px 0}
+}
 </style>
 </head>
+
 <body>
-<nav><div class="container nav"><a class="logo" href="#home">Sawera<span>.</span></a><div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+
+<nav>
+<div class="container nav">
+<a class="logo" href="#home">Sawera<span>.</span></a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
 
 <main id="home">
+
 <section class="hero container">
 <div>
 <div class="badge">SEO EXPERT • 2 YEARS EXPERIENCE</div>
-<h1>Grow your visibility.<br><span>Get found online.</span></h1>
-<p>I'm Sawera Abbas, an SEO Expert helping businesses improve search visibility through practical SEO strategies, website optimization, local search and digital content.</p>
-<div class="buttons"><a class="btn primary" href="#projects">View My Work</a><a class="btn" href="#contact">Let's Connect</a></div>
+
+<h1>
+Grow your visibility.<br>
+<span>Get found online.</span>
+</h1>
+
+<p>
+I'm Sawera Abbas, an SEO Expert helping businesses improve search visibility through practical SEO strategies, website optimization, local search and digital content.
+</p>
+
+<div class="buttons">
+<a class="btn primary" href="#projects">View My Work</a>
+<a class="btn" href="#contact">Let's Connect</a>
 </div>
-<div class="profile-card"><div class="initials">SA</div><h3>Sawera Abbas</h3><p>SEO Expert</p><p>Based in Pakistan • Working with MuzzConnect</p></div>
+</div>
+
+<div class="profile-card">
+<div class="initials">SA</div>
+<h3>Sawera Abbas</h3>
+<p>SEO Expert</p>
+<p>Based in Pakistan • Working with MuzzConnect</p>
+</div>
 </section>
 
-<section id="about"><div class="container">
-<div class="section-head"><div class="eyebrow">About Me</div><h2>SEO with a practical, results-focused approach.</h2></div>
-<div class="about"><div><p>I am an SEO Expert with <strong>2 years of experience</strong> working on websites across different business niches. My focus is on improving website structure, search visibility and online presence through clear and consistent SEO work.</p><p>I completed my <strong>BSc from BZU Multan</strong> and learned my professional SEO skills at <strong>The Net Rider</strong>. I currently work with <strong>MuzzConnect</strong>, where I continue to build hands-on experience in SEO and digital marketing.</p></div>
-<div class="facts"><div class="fact"><strong>2+</strong><small>Years Experience</small></div><div class="fact"><strong>6+</strong><small>Websites Worked On</small></div><div class="fact"><strong>6</strong><small>Core Services</small></div><div class="fact"><strong>BSc</strong><small>BZU Multan</small></div></div></div>
-</div></section>
 
-<section id="services"><div class="container">
-<div class="section-head"><div class="eyebrow">What I Do</div><h2>My professional services</h2><p>From search optimization to social media support, I help keep your digital presence organized and search-friendly.</p></div>
+<section id="about">
+<div class="container">
+
+<div class="section-head">
+<div class="eyebrow">About Me</div>
+<h2>SEO with a practical, results-focused approach.</h2>
+</div>
+
+<div class="about">
+
+<div>
+<p>
+I am an SEO Expert with <strong>2 years of experience</strong> working on websites across different business niches. My focus is on improving website structure, search visibility and online presence through clear and consistent SEO work.
+</p>
+
+<p>
+I completed my <strong>BSc from BZU Multan</strong> and learned my professional SEO skills at <strong>The Net Rider</strong>. I currently work with <strong>MuzzConnect</strong>, where I continue to build hands-on experience in SEO and digital marketing.
+</p>
+</div>
+
+<div class="facts">
+<div class="fact">
+<strong>2+</strong>
+<small>Years Experience</small>
+</div>
+
+<div class="fact">
+<strong>6+</strong>
+<small>Websites Worked On</small>
+</div>
+
+<div class="fact">
+<strong>6</strong>
+<small>Core Services</small>
+</div>
+
+<div class="fact">
+<strong>BSc</strong>
+<small>BZU Multan</small>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="services">
+<div class="container">
+
+<div class="section-head">
+<div class="eyebrow">What I Do</div>
+<h2>My professional services</h2>
+<p>
+From search optimization to social media support, I help keep your digital presence organized and search-friendly.
+</p>
+</div>
+
 <div class="grid">
-<div class="card"><div class="icon">⌕</div><h3>On-Page SEO</h3><p>Keyword optimization, headings, content structure, internal linking, metadata and page-level improvements.</p></div>
-<div class="card"><div class="icon">↗</div><h3>Off-Page SEO</h3><p>Link-building support, backlink research and off-site activities designed to strengthen website authority.</p></div>
-<div class="card"><div class="icon">⚙</div><h3>Technical SEO</h3><p>Technical checks, indexing support, site structure, performance and SEO-friendly website improvements.</p></div>
-<div class="card"><div class="icon">⌖</div><h3>Local SEO</h3><p>Local visibility, business profile optimization and location-focused SEO for stronger local search presence.</p></div>
-<div class="card"><div class="icon">◉</div><h3>Social Media Posting</h3><p>Consistent social media content, captions and posting support to keep brands active online.</p></div>
-<div class="card"><div class="icon">✦</div><h3>Canva Design</h3><p>Clean and engaging social media graphics, promotional posts and simple branded visual content.</p></div>
-</div></div></section>
 
-<section><div class="container">
-<div class="section-head"><div class="eyebrow">Skills</div><h2>Tools & working strengths</h2></div>
-<div class="skills"><span class="skill">SEO Strategy</span><span class="skill">Keyword Research</span><span class="skill">On-Page SEO</span><span class="skill">Off-Page SEO</span><span class="skill">Technical SEO</span><span class="skill">Local SEO</span><span class="skill">Content Optimization</span><span class="skill">Website Optimization</span><span class="skill">Social Media</span><span class="skill">Canva</span></div>
-</div></section>
+<div class="card">
+<div class="icon">⌕</div>
+<h3>On-Page SEO</h3>
+<p>
+Keyword optimization, headings, content structure, internal linking, metadata and page-level improvements.
+</p>
+</div>
 
-<section id="projects"><div class="container">
-<div class="section-head"><div class="eyebrow">Selected Work</div><h2>Websites I've worked on</h2><p>A selection of websites where I have worked on SEO, content, optimization and digital presence.</p></div>
+<div class="card">
+<div class="icon">↗</div>
+<h3>Off-Page SEO</h3>
+<p>
+Link-building support, backlink research and off-site activities designed to strengthen website authority.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">⚙</div>
+<h3>Technical SEO</h3>
+<p>
+Technical checks, indexing support, site structure, performance and SEO-friendly website improvements.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">⌖</div>
+<h3>Local SEO</h3>
+<p>
+Local visibility, business profile optimization and location-focused SEO for stronger local search presence.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">◉</div>
+<h3>Social Media Posting</h3>
+<p>
+Consistent social media content, captions and posting support to keep brands active online.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">✦</div>
+<h3>Canva Design</h3>
+<p>
+Clean and engaging social media graphics, promotional posts and simple branded visual content.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section>
+<div class="container">
+
+<div class="section-head">
+<div class="eyebrow">Skills</div>
+<h2>Tools & working strengths</h2>
+</div>
+
+<div class="skills">
+<span class="skill">SEO Strategy</span>
+<span class="skill">Keyword Research</span>
+<span class="skill">On-Page SEO</span>
+<span class="skill">Off-Page SEO</span>
+<span class="skill">Technical SEO</span>
+<span class="skill">Local SEO</span>
+<span class="skill">Content Optimization</span>
+<span class="skill">Website Optimization</span>
+<span class="skill">Social Media</span>
+<span class="skill">Canva</span>
+</div>
+
+</div>
+</section>
+
+
+<section id="projects">
+<div class="container">
+
+<div class="section-head">
+<div class="eyebrow">Selected Work</div>
+<h2>Websites I've worked on</h2>
+<p>
+A selection of websites where I have worked on SEO, content, optimization and digital presence.
+</p>
+</div>
+
 <div class="projects">
-<div class="project"><div><h3>Customized Furniture</h3><p>customizedfurniture.ae</p></div><a class="view" href="https://customizedfurniture.ae/" target="_blank">View ↗</a></div>
-<div class="project"><div><h3>Dubai Rubber Mats</h3><p>dubairubbermats.com</p></div><a class="view" href="https://dubairubbermats.com/" target="_blank">View ↗</a></div>
-<div class="project"><div><h3>Luxury Carpets</h3><p>luxurycarpets.ae</p></div><a class="view" href="https://luxurycarpets.ae/" target="_blank">View ↗</a></div>
-<div class="project"><div><h3>Customize Cushion</h3><p>customizecushion.ae</p></div><a class="view" href="https://customizecushion.ae/" target="_blank">View ↗</a></div>
-<div class="project"><div><h3>Dubai Rubber Flooring</h3><p>dubairubberflooring.ae</p></div><a class="view" href="https://dubairubberflooring.ae/" target="_blank">View ↗</a></div>
-<div class="project"><div><h3>Stair Carpet Dubai</h3><p>staircarpetdubai.com</p></div><a class="view" href="https://staircarpetdubai.com/" target="_blank">View ↗</a></div>
-</div></div></section>
 
-<section><div class="container"><div class="cta"><h2>Need an SEO-focused digital presence?</h2><p>Let's connect and discuss how I can support your website's visibility, optimization and online growth.</p><a class="btn primary" href="mailto:saweraabbas1272@gmail.com">Contact Me</a></div></div></section>
+<div class="project">
+<div>
+<h3>Customized Furniture</h3>
+<p>customizedfurniture.ae</p>
+</div>
+<a class="view" href="https://customizedfurniture.ae/" target="_blank">View ↗</a>
+</div>
 
-<section id="contact"><div class="container">
-<div class="section-head"><div class="eyebrow">Get In Touch</div><h2>Let's work together.</h2></div>
+<div class="project">
+<div>
+<h3>Dubai Rubber Mats</h3>
+<p>dubairubbermats.com</p>
+</div>
+<a class="view" href="https://dubairubbermats.com/" target="_blank">View ↗</a>
+</div>
+
+<div class="project">
+<div>
+<h3>Luxury Carpets</h3>
+<p>luxurycarpets.ae</p>
+</div>
+<a class="view" href="https://luxurycarpets.ae/" target="_blank">View ↗</a>
+</div>
+
+<div class="project">
+<div>
+<h3>Customize Cushion</h3>
+<p>customizecushion.ae</p>
+</div>
+<a class="view" href="https://customizecushion.ae/" target="_blank">View ↗</a>
+</div>
+
+<div class="project">
+<div>
+<h3>Dubai Rubber Flooring</h3>
+<p>dubairubberflooring.ae</p>
+</div>
+<a class="view" href="https://dubairubberflooring.ae/" target="_blank">View ↗</a>
+</div>
+
+<div class="project">
+<div>
+<h3>Stair Carpet Dubai</h3>
+<p>staircarpetdubai.com</p>
+</div>
+<a class="view" href="https://staircarpetdubai.com/" target="_blank">View ↗</a>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section>
+<div class="container">
+
+<div class="cta">
+<h2>Need an SEO-focused digital presence?</h2>
+
+<p>
+Let's connect and discuss how I can support your website's visibility, optimization and online growth.
+</p>
+
+<a class="btn primary" href="mailto:saweraabbas1272@gmail.com">
+Contact Me
+</a>
+</div>
+
+</div>
+</section>
+
+
+<section id="contact">
+<div class="container">
+
+<div class="section-head">
+<div class="eyebrow">Get In Touch</div>
+<h2>Let's work together.</h2>
+</div>
+
 <div class="contact">
-<div class="contact-box"><span>Email</span><a href="mailto:saweraabbas1272@gmail.com">saweraabbas1272@gmail.com</a></div>
-<div class="contact-box"><span>Phone</span><a href="tel:+923134266810">0313 4266810</a></div>
-<div class="contact-box"><span>Current Company</span><strong>MuzzConnect</strong></div>
-<div class="contact-box"><span>Education</span><strong>BSc — BZU Multan</strong></div>
-</div></div></section>
+
+<div class="contact-box">
+<span>Email</span>
+<a href="mailto:saweraabbas1272@gmail.com">
+saweraabbas1272@gmail.com
+</a>
+</div>
+
+<div class="contact-box">
+<span>Phone</span>
+<a href="tel:+923134266810">
+0313 4266810
+</a>
+</div>
+
+<div class="contact-box">
+<span>Current Company</span>
+<strong>MuzzConnect</strong>
+</div>
+
+<div class="contact-box">
+<span>Education</span>
+<strong>BSc — BZU Multan</strong>
+</div>
+
+</div>
+</div>
+</section>
+
 </main>
-<footer>© 2026 Sawera Abbas. SEO Expert Portfolio.</footer>
+
+<footer>
+© 2026 Sawera Abbas. SEO Expert Portfolio.
+</footer>
+
 </body>
 </html>
